@@ -24,13 +24,13 @@ SpaceX's proposal provides an opportunity to examine the relationship between te
 
 ## 3. Key Findings
 
-*To be completed after the research is finalized.*
+- **Project details:** SpaceX has proposed a large-scale AI supercomputing facility in Starbase, Texas, alongside a natural-gas-powered electricity plant. Reports describe a proposed site of approximately 444 acres and an estimated $24 billion investment for the initial phases.
+- **Reason for the project:** The project reflects the growing demand for computing infrastructure and electricity as artificial intelligence continues to advance.
+- **AI connection:** AI systems require powerful computers and data centres to process information, train models, and operate AI applications.
+- **Potential benefits:** The proposal could support technological development, expand computing capacity, and create construction and employment opportunities.
+- **Potential concerns:** The project raises concerns about greenhouse gas emissions, air pollution, water and electricity consumption, and potential effects on surrounding communities.
 
-- **Project details:** [Summarize what SpaceX is proposing.]
-- **Reason for the project:** [Explain why the facility is being developed.]
-- **AI connection:** [Explain how the facility supports AI computing.]
-- **Potential benefits:** [Summarize economic, technological, and employment benefits.]
-- **Potential concerns:** [Summarize environmental, energy, and community concerns.]
+*Note: The investment figure and facility details describe reported plans and estimates, not a completed or fully operational project.*
 
 ## 4. Presentation
 
@@ -38,10 +38,13 @@ SpaceX's proposal provides an opportunity to examine the relationship between te
 
 **Required duration:** 2:30–3:00 minutes
 
-**YouTube link:** [Add public YouTube video link]
+**Status:** Completed
+
+**YouTube presentation:** [Watch our presentation](https://www.youtube.com/watch?v=jqozeTsnDYc)
 
 ### Presentation Materials
-See the [`presentation-materials/`](presentation-materials/) folder for the presentation script, slides, and supporting visuals.
+
+See the [`presentation-materials/`](presentation-materials/) folder for the presentation scripts, individual recordings, slides, and supporting materials.
 
 ## 5. Final Discussion Question
 
@@ -63,9 +66,46 @@ Each evaluation will include category scores, an overall score out of 100, stren
 Our group will reflect on the AI evaluation results and our experience using AI tools throughout the project.
 
 The reflection will cover:
+
 - Comparison of the two AI evaluations.
 - Agreement or disagreement with the AI feedback.
 - Changes made based on the feedback.
 - AI tools used during research.
 - What worked and what did not work when using AI.
 - What we learned from the experience.
+
+See [`reflection.md`](reflection.md) for the completed group reflection.
+
+## 8. Research and Sources
+
+Our research notes and supporting references are available in the repository:
+
+- [`research-notes/`](research-notes/)
+- [`SOURCES.md`](SOURCES.md)
+
+These materials support our discussion of SpaceX's proposal, AI computing infrastructure, energy demand, and potential environmental impacts.
+
+## 9. GitHub Collaboration
+
+Our group used GitHub to organize and collaborate on the project through:
+
+- Individual branches and commits.
+- Issues and pull requests.
+- GitHub Discussions.
+- Shared research and presentation materials.
+
+## 10. Project Structure
+
+```text
+CEP2-AI-Current-Event/
+├── ai-evaluation/
+│   ├── ai-model-1.md
+│   └── ai-model-2.md
+├── presentation-materials/
+│   ├── Individual scripts and recordings
+│   └── Final presentation materials
+├── research-notes/
+├── README.md
+├── SOURCES.md
+└── reflection.md
+```
