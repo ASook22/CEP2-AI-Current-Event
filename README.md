@@ -3,10 +3,11 @@
 ## CEP Presentation 2 – AI Current Event
 
 ### Group Members
-- Amrit Sooklal
-- Nico Rustico
-- Arman Hajiani
-- Peace Bello
+- Amrit Sooklal (asooklal1@myseneca.ca) 
+- Peace Bello (pbbello@myseneca.ca)
+- Arman Hajiani (ahajiani@myseneca.ca)
+- Nico Rustico(nrustico@myseneca.ca)
+
 
 ---
 
